@@ -1,0 +1,1 @@
+This repository contains the Phase 4 Data Mining Python code and the dataset required to run and reproduce the results of the project. The project focuses on applying data mining techniques to analyze and interpret the dataset. Make sure to upload the CSV file in the “Load the Dataset” section. Run the cells step-by-step from top to bottom.
